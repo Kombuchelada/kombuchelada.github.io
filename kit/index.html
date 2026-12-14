@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kombuchelada kit: project page template</title>
+<meta name="description" content="The shared page template and components for every Kombuchelada site.">
+<meta name="robots" content="noindex">
+<!-- REQUIRED: preload the font and link the kit. In a project, both live in site/kit/ (scripts/sync-kit.sh). -->
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="kombuchelada.css">
+<!-- REQUIRED: the project's accent, its icon's main color. It only paints the plate's top band. -->
+<style>:root { --accent: #2563eb; }</style>
+</head>
+<body>
+<a class="k-skip" href="#main">Skip to content</a>
+
+<!-- REQUIRED, IDENTICAL ON EVERY SITE: the family strip. -->
+<header class="k-family"><div class="k-wrap"><a class="k-mark" href="https://kombuchelada.github.io/">Kombuchelada</a>
+  <nav aria-label="Kombuchelada"><a class="k-hide-m" href="https://kombuchelada.github.io/#projects">All projects</a><a href="https://kombuchelada.github.io/#help">Get help</a><a href="https://ko-fi.com/captain_dan">Support on Ko-fi</a></nav></div></header>
+
+<!-- REQUIRED: the project bar. Name and icon link to the project's home; nav holds its own sections and pages.
+     On a sub-page, mark the current entry with aria-current="page". -->
+<header class="k-pbar"><div class="k-wrap"><a class="k-pname" href="#"><img src="../img/netbar.png" alt="">Example</a>
+  <nav aria-label="Example"><a href="#features">Features</a><a href="#install">Install</a><a href="#faq">FAQ</a><a href="https://github.com/Kombuchelada">GitHub</a></nav></div></header>
+
+<main id="main" class="k-wrap">
+  <!-- REQUIRED: the hero. Headline says what it does; lede says why; primary action first. -->
+  <section class="k-hero">
+    <div>
+      <h1>A one-line promise of what this does</h1>
+      <p class="k-lede">Two or three sentences: the problem, and how this solves it, in the visitor's words. No feature list here.</p>
+      <div class="k-actions">
+        <a class="k-btn k-primary" href="#install">Download for Mac</a>
+        <a class="k-btn" href="#">View on GitHub</a>
+      </div>
+      <div class="k-cmd"><code>brew install --cask kombuchelada/tap/example</code></div>
+      <p class="k-fine">Optional fine print: license, requirements, signing.</p>
+    </div>
+    <!-- REQUIRED: the rating plate. Four to six facts a visitor checks before installing. Keys are short nouns. -->
+    <aside class="k-plate" aria-label="Example at a glance">
+      <i class="k-rivet tl"></i><i class="k-rivet tr"></i><i class="k-rivet bl"></i><i class="k-rivet br"></i>
+      <div class="k-plate-head"><img src="../img/netbar.png" alt=""><div><div class="k-n">Example</div><div class="k-by">Made by Kombuchelada</div></div></div>
+      <dl class="k-specs">
+        <div><dt>Runs on</dt><dd>macOS 14 Sonoma or later</dd></div>
+        <div><dt>Chips</dt><dd>Apple silicon and Intel</dd></div>
+        <div><dt>Install</dt><dd>Installer, zip or Homebrew</dd></div>
+        <div><dt>License</dt><dd>MIT</dd></div>
+      </dl>
+    </aside>
+  </section>
+
+  <!-- The product visual: a screenshot, a <picture> with light and dark sources, or a small HTML demo. -->
+  <figure class="k-visual">
+    <picture>
+      <source srcset="../img/netbar.png" media="(prefers-color-scheme: dark)">
+      <img src="../img/netbar.png" alt="Describe what the screenshot shows" width="96" height="96" style="width:96px;margin:0 auto">
+    </picture>
+    <figcaption>Captions describe what the picture shows, in a sentence.</figcaption>
+  </figure>
+
+  <!-- Sections: an h2, a short paragraph, then whatever fits. -->
+  <section class="k-sec" id="features">
+    <h2>Features in a cell panel</h2>
+    <p>Cells take <code>--cols</code> (default 4) and <code>--cols-m</code> on phones (default 2). Each cell can hold a glyph image, a bold name and a line of text.</p>
+    <ul class="k-cells" style="--cols: 3; --cols-m: 1">
+      <li><b>First thing</b><span>What it does for you.</span></li>
+      <li><b>Second thing</b><span>What it does for you.</span></li>
+      <li><b>Third thing</b><span>What it does for you.</span></li>
+    </ul>
+  </section>
+
+  <section class="k-sec" id="install">
+    <h2>Install</h2>
+    <p>Code blocks, tables and lists are styled with no extra classes.</p>
+    <pre><code>brew install --cask kombuchelada/tap/example</code></pre>
+    <table>
+      <thead><tr><th>Setting</th><th>What it does</th></tr></thead>
+      <tbody><tr><td><code>EXAMPLE_PORT</code></td><td>The port to listen on.</td></tr><tr><td><code>EXAMPLE_TOKEN</code></td><td>Optional. Turns on the controls.</td></tr></tbody>
+    </table>
+    <div class="k-split">
+      <div><h3>Two columns</h3><p>Use <code>.k-split</code> for side-by-side blocks; it stacks on phones.</p></div>
+      <div><h3>Second column</h3><p>Anything goes here.</p></div>
+    </div>
+  </section>
+
+  <section class="k-sec" id="faq">
+    <h2>FAQ</h2>
+    <div class="k-faq">
+      <details open><summary>Is a question a summary?</summary><p>Yes: native details and summary, one per question. Open the first if it's the one most people ask.</p></details>
+      <details><summary>Does it need JavaScript?</summary><p>No. Nothing in the kit needs a script.</p></details>
+    </div>
+  </section>
+</main>
+
+<!-- REQUIRED, IDENTICAL ON EVERY SITE apart from the project name and repo: the footer. -->
+<footer class="k-foot"><div class="k-wrap">
+  <div><strong>Kombuchelada</strong><br>Example is one of a dozen small, free tools.</div>
+  <div class="k-links"><a href="https://github.com/Kombuchelada/kombuchelada.github.io/discussions">Ask a question</a><a href="https://github.com/Kombuchelada/example/issues/new/choose">Report a bug</a><a href="https://ko-fi.com/captain_dan">Support on Ko-fi</a><a href="https://kombuchelada.github.io/">All projects</a></div>
+  <div class="k-notes"><p>Free and open source (MIT). Not affiliated with any vendor named here.</p><p>Visits are counted anonymously with <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>, without cookies.</p></div>
+</div></footer>
+<!-- REQUIRED on every github.io page: the shared analytics beacon, exactly once. Left out of this template page. -->
+</body>
+</html>
