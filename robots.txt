@@ -1,2 +1,11 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://kombuchelada.github.io/sitemap.xml
+Sitemap: https://kombuchelada.github.io/altarwatch/sitemap.xml
+Sitemap: https://kombuchelada.github.io/enshrouded-save/sitemap.xml
+Sitemap: https://kombuchelada.github.io/fanwise/sitemap.xml
+Sitemap: https://kombuchelada.github.io/glowbar/sitemap.xml
+Sitemap: https://kombuchelada.github.io/ha-verizon-fios-router/sitemap.xml
+Sitemap: https://kombuchelada.github.io/lights/sitemap.xml
+Sitemap: https://kombuchelada.github.io/netbar/sitemap.xml
