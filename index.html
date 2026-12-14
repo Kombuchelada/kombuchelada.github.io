@@ -6,119 +6,88 @@
 <title>Kombuchelada: projects, help and support</title>
 <meta name="description" content="Every Kombuchelada project in one place, with where to get help, report a bug, or support the work.">
 <link rel="canonical" href="https://kombuchelada.github.io/">
-<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Kombuchelada">
+<meta property="og:description" content="Small, free tools and sites: baseball stats, Mac menu bar apps, and utilities for Home Assistant and game servers.">
+<meta property="og:url" content="https://kombuchelada.github.io/">
+<meta property="og:type" content="website">
+<link rel="preload" href="kit/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="kit/kombuchelada.css">
 </head>
 <body>
-<header class="wrap">
-  <h1>Kombuchelada</h1>
-  <p class="lede">Small tools and sites I build in my spare time: baseball stats, Mac menu bar apps,
-  Home Assistant and game-server utilities. Everything is free and open source.</p>
-  <nav class="jump" aria-label="On this page">
-    <a href="#projects">Projects</a>
-    <a href="#help">Get help</a>
-    <a href="#support">Support the work</a>
-  </nav>
-</header>
+<a class="k-skip" href="#main">Skip to content</a>
+<header class="k-family"><div class="k-wrap"><a class="k-mark" href="./">Kombuchelada</a>
+  <nav aria-label="Kombuchelada"><a href="#projects" class="k-hide-m">All projects</a><a href="#help">Get help</a><a href="https://ko-fi.com/captain_dan">Support on Ko-fi</a></nav></div></header>
 
-<main class="wrap">
-<section id="projects" aria-labelledby="projects-h">
-  <h2 id="projects-h">Projects</h2>
+<main id="main" class="k-wrap">
+  <section class="k-hubhead">
+    <h1>Kombuchelada</h1>
+    <p class="k-lede">Small tools and sites I build in my spare time: baseball stats, Mac menu bar apps, and utilities for Home Assistant and game servers. Everything here is free and open source.</p>
+    <div class="k-actions"><a class="k-btn k-primary" href="#help">Get help</a><a class="k-btn" href="https://ko-fi.com/captain_dan">Support on Ko-fi</a></div>
+  </section>
 
-  <h3>Sites</h3>
-  <ul class="cards">
-    <li>
-      <h4><a href="https://wpblstats.com">WPBL Stats</a></h4>
-      <p>Leaderboards, player pages, box scores and standings for the Women's Pro Baseball League.</p>
-      <p class="links"><a href="https://github.com/Kombuchelada/wpbl-stats">Code</a> · <a href="https://wpblstats.com/about">Report a wrong number</a></p>
-    </li>
-    <li>
-      <h4><a href="https://kombuchelada.github.io/lights/">Lumessa</a></h4>
-      <p>Realtime light-stimulus control for a phone in a headset: a controller app and a phone client.</p>
-      <p class="links"><a href="https://app.lumessa.xyz">Open the app</a> · <a href="https://github.com/Kombuchelada/lights">Code</a> · <a href="https://github.com/Kombuchelada/lights/issues/new/choose">Report a bug</a></p>
-    </li>
-    <li>
-      <h4><a href="https://yearoftheglizzy.com">Year of the Glizzy</a></h4>
-      <p>A Discord bot and dashboard that count how many hot dogs everyone has eaten.</p>
-      <p class="links"><a href="https://github.com/Kombuchelada/botdog">Code</a> · <a href="https://github.com/Kombuchelada/botdog/issues/new/choose">Report a bug</a></p>
-    </li>
-  </ul>
+  <div id="projects">
+    <section class="k-rack" aria-labelledby="g0">
+      <h2 id="g0">Sites</h2>
+      <ul class="k-units">
+      <li class="k-unit"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic"><img src="img/wpbl.png" alt=""></span>
+        <a class="k-nm" href="https://wpblstats.com">WPBL Stats</a><span class="k-ds">Leaderboards, player pages, box scores and standings for the Women's Pro Baseball League.</span><span class="k-rn">Website</span><span class="k-lk"><a href="https://github.com/Kombuchelada/wpbl-stats">Code</a><a href="https://wpblstats.com/about">Report a wrong number</a></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+      <li class="k-unit"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic"><img src="img/lumessa.svg" alt=""></span>
+        <a class="k-nm" href="https://kombuchelada.github.io/lights/">Lumessa</a><span class="k-ds">Realtime light-stimulus control for a phone in a headset: a controller and a phone client.</span><span class="k-rn">Web app</span><span class="k-lk"><a href="https://app.lumessa.xyz">Open the app</a><a href="https://github.com/Kombuchelada/lights/issues/new/choose">Report a bug</a></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+      <li class="k-unit"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic"><span aria-hidden="true">🌭</span></span>
+        <a class="k-nm" href="https://yearoftheglizzy.com">Year of the Glizzy</a><span class="k-ds">A Discord bot and dashboard that count how many hot dogs everyone has eaten.</span><span class="k-rn">Discord bot</span><span class="k-lk"><a href="https://github.com/Kombuchelada/botdog">Code</a><a href="https://github.com/Kombuchelada/botdog/issues/new/choose">Report a bug</a></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+      </ul>
+    </section>
+    <section class="k-rack" aria-labelledby="g1">
+      <h2 id="g1">Mac apps</h2>
+      <ul class="k-units">
+      <li class="k-unit"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic"><img src="img/glowbar.png" alt=""></span>
+        <a class="k-nm" href="https://kombuchelada.github.io/glowbar/">Glowbar</a><span class="k-ds">Control the RGB lighting on GIGABYTE AORUS FO-series monitors from the menu bar.</span><span class="k-rn">macOS 14+</span><span class="k-lk"><a href="https://github.com/Kombuchelada/glowbar">Code</a><a href="https://github.com/Kombuchelada/glowbar/issues/new/choose">Report a bug</a></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+      <li class="k-unit"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic"><img src="img/fanwise.png" alt=""></span>
+        <a class="k-nm" href="https://kombuchelada.github.io/fanwise/">Fanwise</a><span class="k-ds">Choose fan curves on Intel Macs from the menu bar.</span><span class="k-rn">macOS 14+, Intel</span><span class="k-lk"><a href="https://github.com/Kombuchelada/fanwise">Code</a><a href="https://github.com/Kombuchelada/fanwise/issues/new/choose">Report a bug</a></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+      <li class="k-unit"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic"><img src="img/netbar.png" alt=""></span>
+        <a class="k-nm" href="https://kombuchelada.github.io/netbar/">Netbar</a><span class="k-ds">A menu bar icon that shows whether your Mac is on Ethernet or Wi-Fi.</span><span class="k-rn">macOS 14+</span><span class="k-lk"><a href="https://github.com/Kombuchelada/netbar">Code</a><a href="https://github.com/Kombuchelada/netbar/issues/new/choose">Report a bug</a></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+      </ul>
+    </section>
+    <section class="k-rack" aria-labelledby="g2">
+      <h2 id="g2">Home and hardware</h2>
+      <ul class="k-units">
+      <li class="k-unit"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic"><img src="img/fios.png" alt=""></span>
+        <a class="k-nm" href="https://kombuchelada.github.io/ha-verizon-fios-router/">Fios Router for Home Assistant</a><span class="k-ds">WAN status, devices, data usage, guest Wi-Fi and reboot for the Verizon CHR30A, through HACS.</span><span class="k-rn">Home Assistant</span><span class="k-lk"><a href="https://github.com/Kombuchelada/ha-verizon-fios-router">Code</a><a href="https://github.com/Kombuchelada/ha-verizon-fios-router/issues/new/choose">Report a bug</a></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+      <li class="k-unit"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic"><img src="img/gpulux.svg" alt=""></span>
+        <a class="k-nm" href="https://github.com/Kombuchelada/gpulux">gpulux</a><span class="k-ds">RGB lighting control for MSI RTX 40-series cards on Linux.</span><span class="k-rn">Linux</span><span class="k-lk"><a href="https://github.com/Kombuchelada/gpulux/issues/new/choose">Report a bug</a></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+      </ul>
+    </section>
+    <section class="k-rack" aria-labelledby="g3">
+      <h2 id="g3">Enshrouded</h2>
+      <ul class="k-units">
+      <li class="k-unit"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic"><img src="img/altarwatch.png" alt=""></span>
+        <a class="k-nm" href="https://kombuchelada.github.io/altarwatch/">Altarwatch</a><span class="k-ds">A status page for an Enshrouded dedicated server: who's on, how it's running, and a map of your Flame Altars.</span><span class="k-rn">Docker, Unraid</span><span class="k-lk"><a href="https://github.com/Kombuchelada/altarwatch">Code</a><a href="https://github.com/Kombuchelada/altarwatch/issues/new/choose">Report a bug</a></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+      <li class="k-unit"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic"><img src="img/enshrouded-save.png" alt=""></span>
+        <a class="k-nm" href="https://kombuchelada.github.io/enshrouded-save/">enshrouded-save</a><span class="k-ds">Read Enshrouded world saves: a Node library, a command line tool, and the save format written down.</span><span class="k-rn">Node 24+</span><span class="k-lk"><a href="https://github.com/Kombuchelada/enshrouded-save">Code</a><a href="https://github.com/Kombuchelada/enshrouded-save/issues/new/choose">Report a bug</a></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+      </ul>
+    </section>
+  </div>
 
-  <h3>Mac apps</h3>
-  <ul class="cards">
-    <li>
-      <h4><a href="https://kombuchelada.github.io/glowbar/">Glowbar</a></h4>
-      <p>Control the RGB lighting on GIGABYTE AORUS FO-series monitors from the menu bar.</p>
-      <p class="links"><a href="https://github.com/Kombuchelada/glowbar">Code</a> · <a href="https://github.com/Kombuchelada/glowbar/issues/new/choose">Report a bug</a></p>
-    </li>
-    <li>
-      <h4><a href="https://kombuchelada.github.io/fanwise/">Fanwise</a></h4>
-      <p>Choose fan curves on Intel Macs from the menu bar.</p>
-      <p class="links"><a href="https://github.com/Kombuchelada/fanwise">Code</a> · <a href="https://github.com/Kombuchelada/fanwise/issues/new/choose">Report a bug</a></p>
-    </li>
-    <li>
-      <h4><a href="https://kombuchelada.github.io/netbar/">Netbar</a></h4>
-      <p>A menu bar icon that shows whether your Mac is on Ethernet or Wi-Fi.</p>
-      <p class="links"><a href="https://github.com/Kombuchelada/netbar">Code</a> · <a href="https://github.com/Kombuchelada/netbar/issues/new/choose">Report a bug</a></p>
-    </li>
-  </ul>
-
-  <h3>Home and hardware</h3>
-  <ul class="cards">
-    <li>
-      <h4><a href="https://kombuchelada.github.io/ha-verizon-fios-router/">Verizon Fios Router for Home Assistant</a></h4>
-      <p>WAN status, devices, data usage, guest Wi-Fi and reboot for the CHR30A router, through HACS.</p>
-      <p class="links"><a href="https://github.com/Kombuchelada/ha-verizon-fios-router">Code</a> · <a href="https://github.com/Kombuchelada/ha-verizon-fios-router/issues/new/choose">Report a bug</a></p>
-    </li>
-    <li>
-      <h4><a href="https://github.com/Kombuchelada/gpulux">gpulux</a></h4>
-      <p>RGB lighting control for MSI RTX 40-series cards on Linux.</p>
-      <p class="links"><a href="https://github.com/Kombuchelada/gpulux/issues/new/choose">Report a bug</a></p>
-    </li>
-  </ul>
-
-  <h3>Enshrouded</h3>
-  <ul class="cards">
-    <li>
-      <h4><a href="https://kombuchelada.github.io/altarwatch/">Altarwatch</a></h4>
-      <p>A status page for an Enshrouded dedicated server: who's on, how it's running, and a map of your Flame Altars.</p>
-      <p class="links"><a href="https://github.com/Kombuchelada/altarwatch">Code</a> · <a href="https://github.com/Kombuchelada/altarwatch/issues/new/choose">Report a bug</a></p>
-    </li>
-    <li>
-      <h4><a href="https://kombuchelada.github.io/enshrouded-save/">enshrouded-save</a></h4>
-      <p>Read Enshrouded world saves: a Node library, a CLI, and the save format written down.</p>
-      <p class="links"><a href="https://github.com/Kombuchelada/enshrouded-save">Code</a> · <a href="https://github.com/Kombuchelada/enshrouded-save/issues/new/choose">Report a bug</a></p>
-    </li>
-  </ul>
-</section>
-
-<section id="help" aria-labelledby="help-h">
-  <h2 id="help-h">Get help</h2>
-  <ol class="steps">
-    <li><strong>Questions, ideas, "is this supposed to happen?"</strong> Ask in
-      <a href="https://github.com/Kombuchelada/kombuchelada.github.io/discussions">Discussions</a>.
-      One forum covers every project, so you don't need to work out where it goes.</li>
-    <li><strong>Something is broken.</strong> Use the project's <em>Report a bug</em> link above.
-      Most have a short form asking for what I need to reproduce it.</li>
-    <li><strong>No GitHub account?</strong> Email
-      <a href="mailto:voting_wheeler9v@icloud.com">voting_wheeler9v@icloud.com</a> and say which project it's about.</li>
-    <li><strong>A security problem.</strong> Please don't post it publicly. Use the
-      <em>Security → Report a vulnerability</em> button in that project's repository, or email me.</li>
-  </ol>
-  <p class="note">These are spare-time projects, so replies can take a few days.</p>
-</section>
-
-<section id="support" aria-labelledby="support-h">
-  <h2 id="support-h">Support the work</h2>
-  <p>Everything here is free, with no ads and no tracking cookies. If something saved you time or you just
-  enjoy it, a tip on Ko-fi helps cover hosting and keeps new things coming.</p>
-  <p><a class="button" href="https://ko-fi.com/captain_dan">Support me on Ko-fi</a></p>
-</section>
+  <section class="k-rack" id="help" aria-labelledby="help-h">
+    <h2 id="help-h">Help and support</h2>
+    <ul class="k-units">
+      <li class="k-unit k-feature"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic" aria-hidden="true">?</span>
+        <span class="k-nm">Get help</span>
+        <span class="k-ds">Questions and ideas go to <a href="https://github.com/Kombuchelada/kombuchelada.github.io/discussions">Discussions</a>, one forum for every project. Something broken? Use the project's <em>Report a bug</em> link above. No GitHub account? Email <a href="mailto:voting_wheeler9v@icloud.com">voting_wheeler9v@icloud.com</a> and say which project it's about. A security problem? Use the repository's <em>Security → Report a vulnerability</em> button, or email.</span>
+        <span class="k-rn">Replies in a few days</span><span class="k-lk"></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+      <li class="k-unit k-feature" id="support"><span class="k-ear" aria-hidden="true"><i></i><i></i></span><span class="k-ic" aria-hidden="true">☕</span>
+        <span class="k-nm">Support the work</span>
+        <span class="k-ds">Everything here is free, with no ads and no tracking cookies. If something saved you time, a tip on Ko-fi helps cover hosting and keeps new things coming.</span>
+        <span class="k-rn">Ko-fi</span><span class="k-lk"><a href="https://ko-fi.com/captain_dan">Support on Ko-fi</a></span><span class="k-ear" aria-hidden="true"><i></i><i></i></span></li>
+    </ul>
+  </section>
 </main>
 
-<footer class="wrap">
-  <p><a href="https://github.com/Kombuchelada">GitHub</a> · <a href="https://github.com/Kombuchelada/kombuchelada.github.io">Source for this page</a></p>
-  <p>Visits are counted anonymously with <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>, without cookies.</p>
-</footer>
+<footer class="k-foot"><div class="k-wrap">
+  <div><strong>Kombuchelada</strong><br>Free and open source, built in spare time.</div>
+  <div class="k-links"><a href="https://github.com/Kombuchelada/kombuchelada.github.io/discussions">Ask a question</a><a href="#help">Get help</a><a href="https://ko-fi.com/captain_dan">Support on Ko-fi</a><a href="https://github.com/Kombuchelada">GitHub</a><a href="https://github.com/Kombuchelada/kombuchelada.github.io">Source for this page</a></div>
+  <div class="k-notes"><p>Visits are counted anonymously with <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>, without cookies.</p></div>
+</div></footer>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "db69011cd27e475a91346038a0aadecf"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
