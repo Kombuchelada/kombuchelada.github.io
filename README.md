@@ -7,7 +7,10 @@ work. Served at <https://kombuchelada.github.io>.
 - The Sponsor button and default issue links for every repository come from
   [Kombuchelada/.github](https://github.com/Kombuchelada/.github).
 
-Adding a project: add a card to the matching section of `index.html`.
+Adding a project: add a card to the matching section of `index.html`, and its sitemap to
+`robots.txt`: crawlers read robots.txt only at the host's root. Once the project's page is
+live, `scripts/bing-submit.py <key-file> <sitemap-url>` submits the sitemap and its pages to
+Bing Webmaster Tools, where the site is this whole host.
 
 ## The kit
 
