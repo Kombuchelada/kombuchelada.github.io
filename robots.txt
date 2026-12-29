@@ -7,6 +7,7 @@ Sitemap: https://kombuchelada.github.io/enshrouded-save/sitemap.xml
 Sitemap: https://kombuchelada.github.io/fanwise/sitemap.xml
 Sitemap: https://kombuchelada.github.io/glowbar/sitemap.xml
 Sitemap: https://kombuchelada.github.io/ha-verizon-fios-router/sitemap.xml
+Sitemap: https://kombuchelada.github.io/klatch/sitemap.xml
 Sitemap: https://kombuchelada.github.io/lights/sitemap.xml
 Sitemap: https://kombuchelada.github.io/netbar/sitemap.xml
 Sitemap: https://kombuchelada.github.io/retroglow/sitemap.xml
